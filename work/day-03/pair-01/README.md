@@ -20,4 +20,4 @@
 * `screens/01-guard-grid.png` — скриншот запущенной сцены с персонажем на координатной сетке.
 
 ## Результат проверки
-![Сцена Shift с охранником на координатной сетке](./screens/01-guard-grid.png)
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-03/pair-01/01-guard-grid.png
