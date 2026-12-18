@@ -20,4 +20,4 @@
 * `screens/01-popup-v01.png` — скриншот работы всплывающего окна расширения.
 
 ## Результат работы
-![Всплывающее окно расширения Цитатник версии 0.1.0](./screens/01-popup-v01.png)
+[![Всплывающее окно расширения Цитатник версии 0.1.0](./screens/01-popup-v01.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-05/pair-01/01-popup-v01.png)
