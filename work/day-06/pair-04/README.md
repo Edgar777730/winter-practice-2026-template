@@ -25,3 +25,6 @@
 • screens/02-pair4-step.png — скриншот результата шага +5 мин (отключено 12 / 127, защита удержала правый сектор).
 
 Скриншоты работы
+
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-04/01-pair4-protect.png
+
