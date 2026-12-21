@@ -27,3 +27,4 @@
 • screens/02-pair2-clusters.png — скриншот кластеризации заведений (MarkerCluster) и сводки по точкам.
 
 Скриншоты работы
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-02/01-pair2-clusters.png
