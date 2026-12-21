@@ -28,3 +28,4 @@
 
 https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-04/01-pair4-protect.png
 
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-04/02-pair4-step.png
