@@ -28,4 +28,4 @@
 
 ## Скриншоты работы
 [![Контур музея и проверка точки](./screens/01-pair1-project.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-01/01-pair1-project.png)
-![Проверка функции rule в rules.js](./screens/02-pair1-rules.png)
+[![Проверка функции rule в rules.js](./screens/02-pair1-rules.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-06/pair-01/02-pair1-rules.png)
