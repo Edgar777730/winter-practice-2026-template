@@ -21,7 +21,7 @@
 * `screens/04-magic-hands.png` — управление сферой двумя руками (`Магия`, `Радиус 224`).
 
 ## Скриншоты работы
-![Раскрытая ладонь — Зазор 1.23](./screens/01-jarvis-open.png)
+[![Раскрытая ладонь — Зазор 1.23](./screens/01-jarvis-open.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-01/01-jarvis-open.png)
 ![Щипок — Зазор 0.15](./screens/02-jarvis-pinch.png)
 ![Захват окна JARVIS](./screens/03-jarvis-grab.png)
 ![Магия рук — Радиус 224](./screens/04-magic-hands.png)
