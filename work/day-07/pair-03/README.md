@@ -18,6 +18,6 @@
 * `screens/03-game-play.png` — момент поимки цели и набор очков (`Счёт 5`).
 
 ## Скриншоты работы
-![Режим Плеер — управление громкостью жестом](./screens/01-player.png)
-![Режим Игра — отслеживание позы и сбор целей](./screens/02-game-start.png)
-![Режим Игра — поимка шара и Счёт 5](./screens/03-game-play.png)
+[![Режим Плеер — управление громкостью жестом](./screens/01-player.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-03/01-player.png)
+[![Режим Игра — отслеживание позы и сбор целей](./screens/02-game-start.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-03/02-game-start.png)
+[![Режим Игра — поимка шара и Счёт 5](./screens/03-game-play.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-03/03-game-play.png)
