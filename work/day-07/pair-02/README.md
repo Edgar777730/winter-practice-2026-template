@@ -17,5 +17,5 @@
 * `screens/02-galaxy-spiral.png` — скриншот режима `Галактика` (трёхрукавная спираль между руками).
 
 ## Скриншоты работы[
-![Режим Диск — 1500 частиц](./screens/01-galaxy-disk.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-02/01-galaxy-disk.png)
+[![Режим Диск — 1500 частиц]](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-02/01-galaxy-disk.png)
 [![Режим Галактика — спиральные рукава](./screens/02-galaxy-spiral.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-07/pair-02/02-galaxy-spiral.png)
