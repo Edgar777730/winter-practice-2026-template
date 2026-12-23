@@ -4,7 +4,7 @@
 
 | День | Первая пара | Вторая | Третья | Четвёртая |
 |---|---|---|---|---|
-| 01 | [Пара 1](day-01/pair-01/) | [Пара 2](day-01/pair-02/) | [Пара 3](day-01/pair-03/) | [Пара 4](day-01/pair-04/) |
+| 01 | [Пара 1]([day-01/pair-01/](https://github.com/Edgar777730/winter-practice-2026-template/tree/main/work/day-01/pair-01)) | [Пара 2]([day-01/pair-02/](https://github.com/Edgar777730/winter-practice-2026-template/tree/main/work/day-01/pair-02)) | [Пара 3]([day-01/pair-03/](https://github.com/Edgar777730/winter-practice-2026-template/tree/main/work/day-01/pair-03)) | [Пара 4]([day-01/pair-04/](https://github.com/Edgar777730/winter-practice-2026-template/tree/main/work/day-01/pair-04)) |
 | 02 | [Пара 1](day-02/pair-01/) | [Пара 2](day-02/pair-02/) | [Пара 3](day-02/pair-03/) | [Пара 4](day-02/pair-04/) |
 | 03 | [Пара 1](day-03/pair-01/) | [Пара 2](day-03/pair-02/) | [Пара 3](day-03/pair-03/) | [Пара 4](day-03/pair-04/) |
 | 04 | [Пара 1](day-04/pair-01/) | [Пара 2](day-04/pair-02/) | [Пара 3](day-04/pair-03/) | [Пара 4](day-04/pair-04/) |
