@@ -20,10 +20,13 @@
 Состав файлов в папке
 
 • README.md — описание выполненной работы, настроек и результатов проверок;
-• main.py и папка app/ — проект «Отчёт кафе» с полностью расставленными аннотациями типов;
 • screens/01-pair1-errors.png — обнаружение ошибок несовместимых типов в proba.py (Found 2 errors);
 • screens/02-pair1-success.png — чистая проверка mypy app (Success: no issues found in 15 source files);
 • screens/03-pair1-untyped.png — первичная диагностика проекта без типов (Found 17 errors in 10 files);
 • screens/04-pair1-pract45-done.png — прохождение модульных тестов (12 passed) и проверки типов после расстановки аннотаций.
 
 Скриншоты работы
+1)https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-01/01-pair1-errors.png
+2)https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-01/02-pair1-success.png
+3)https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-01/03-pair1-untyped.png
+4)https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-01/04-pair1-pract45-done.png
