@@ -18,8 +18,9 @@
 Состав файлов в папке
 
 • README.md — описание выполненной работы, сравнение форматов и результаты проверок;
-• formatter.py (app/utils/formatter.py) — модуль с докстрингом уровня модуля и докстрингами функций в формате Google;
 • screens/01-pair2-doctest-help.png — докстринги в formatter.py и вывод встроенной справки help();
 • screens/02-pair2-hover.png — всплывающая подсказка Pylance с разделами Args, Returns и Examples в main.py.
 
 Скриншоты работы
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-02/01-pair2-doctest-help.png
+https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-02/02-pair2-hover.png
