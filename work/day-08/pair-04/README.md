@@ -16,14 +16,7 @@
    * подключена тема `html_theme = 'furo'` и заголовок `html_title = 'Отчёт кафе 1.0'`;
    * собранный сайт проверен в браузере: работают дерево навигации по пакетам, локальный поиск, алфавитный указатель, переведённые поля «Параметры», «Результат», «Исключение» и ссылки на исходный код.
 
-## Состав файлов в папке
-* `README.md` — описание выполненной работы, настроек Sphinx и результатов сборки;
-* `docs/source/` — исходные файлы документации (`conf.py`, `index.rst`, `usage.rst`, папка `api/`, `_static/.gitkeep`);
-* `docs/requirements.txt` — зафиксированные версии `sphinx` и `furo`;
-* `app/utils/formatter.py` — модуль с исправленным докстрингом `format_kopeks`;
-* `screens/01-pair4-sphinx-build.png` — структура `docs/source` в VS Code и чистая строгая сборка `sphinx-build` (`build succeeded.`);
-* `screens/02-pair4-furo-site.png` — собранный сайт документации «Отчёт кафе 1.0» в теме **Furo**.
 
 ## Скриншоты работы
-![Структура docs/source и строгая сборка Sphinx](./screens/01-pair4-sphinx-build.png)
-![Сайт документации Отчёт кафе 1.0 в теме Furo](./screens/02-pair4-furo-site.png)
+[![Структура docs/source и строгая сборка Sphinx](./screens/01-pair4-sphinx-build.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-04/01-pair4-sphinx-build.png)
+[![Сайт документации Отчёт кафе 1.0 в теме Furo](./screens/02-pair4-furo-site.png)](https://github.com/Edgar777730/winter-practice-2026-template/blob/main/work/day-08/pair-04/02-pair4-furo-site.png)
